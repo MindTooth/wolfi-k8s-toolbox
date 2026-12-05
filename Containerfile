@@ -14,7 +14,7 @@ RUN \
   ksops=4.5.1-r6 \
   kubectl-1.37-default=1.37.3-r0 \
   kustomize=5.8.3-r3 \
-  mount=2.42.4-r3 \
+  mount=2.42.4-r4 \
   netcat-openbsd=1.239-r1 \
   net-tools=2.10-r40 \
   sops=3.13.3-r13 \
