@@ -5,7 +5,7 @@ FROM cgr.dev/chainguard/wolfi-base:latest@sha256:2c12da5496e21e99003b3db3b9246f0
 RUN \
   --mount=type=cache,target=/var/cache/apk,sharing=locked \
   apk add --update \
-  age=1.3.2-r5 \
+  age=1.4.0-r0 \
   argo-cd-3.4=3.4.3-r1 \
   bind-tools=9.20.31-r0 \
   curl=8.23.0-r5 \
