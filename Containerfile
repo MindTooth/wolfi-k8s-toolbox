@@ -17,6 +17,6 @@ RUN \
   mount=2.42.4-r4 \
   netcat-openbsd=1.239-r1 \
   net-tools=2.10-r40 \
-  sops=3.13.3-r13 \
+  sops=3.13.3-r14 \
   vim=9.2.1479-r0 \
   yq=4.54.3-r1
