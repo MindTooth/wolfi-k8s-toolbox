@@ -7,7 +7,7 @@ RUN \
   apk add --update \
   age=1.4.0-r0 \
   argo-cd-3.4=3.4.3-r1 \
-  bind-tools=9.20.31-r0 \
+  bind-tools=9.20.32-r0 \
   curl=8.23.0-r5 \
   iproute2=7.3.0-r1 \
   jq=1.8.2-r5 \
